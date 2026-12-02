@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>ru</string>
+    <key>CFBundleDisplayName</key>
+    <string>KeepClick</string>
+    <key>CFBundleExecutable</key>
+    <string>KeepClick</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.keepclick.app</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>KeepClick</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>27.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 KeepClick. Capture anything. Keep everything.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>KeepClick использует микрофон для записи вашего голоса во время аудио- и видеозаписей.</string>
+    <key>NSAudioCaptureUsageDescription</key>
+    <string>KeepClick использует системный захват звука (Core Audio Taps) для записи звука собеседников и приложений.</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>KeepClick использует запись экрана для создания скриншотов и записи видео содержимого монитора.</string>
+</dict>
+</plist>
